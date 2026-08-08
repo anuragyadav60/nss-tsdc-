@@ -1,0 +1,18 @@
+REVOKE EXECUTE ON FUNCTION public.add_complaint_note(uuid,text,boolean) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.assign_event_managers(uuid,uuid[]) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.can_see_task(uuid,uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.create_task(text,text,task_priority,timestamp with time zone,text,task_audience,uuid[],uuid[]) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.ensure_task_assignment(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.event_manager_stats(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.nss_totals(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.remove_event_manager(uuid,uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.request_task_completion(uuid,text,text[],text) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.review_task_completion(uuid,boolean,text,uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.start_task(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.sync_task_status(uuid) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.update_complaint_status(uuid,complaint_status,text,text) FROM anon;
+REVOKE EXECUTE ON FUNCTION public.complaints_on_insert() FROM anon, authenticated;
+REVOKE EXECUTE ON FUNCTION public.event_managers_on_attendance() FROM anon, authenticated;
+REVOKE EXECUTE ON FUNCTION public.event_managers_on_complete() FROM anon, authenticated;
+REVOKE EXECUTE ON FUNCTION public.tasks_on_admin_update() FROM anon, authenticated;
+REVOKE EXECUTE ON FUNCTION public.tasks_on_insert() FROM anon, authenticated;

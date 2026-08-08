@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /students
+Disallow: /attendance
+Disallow: /hours
+Disallow: /certificates
+Disallow: /notices
+Disallow: /reports
+Disallow: /profile
+Disallow: /events
+Disallow: /gallery
+Disallow: /auth
+
+Sitemap: https://nss-tsdc.lovable.app/sitemap.xml
